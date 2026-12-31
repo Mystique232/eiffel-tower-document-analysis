@@ -1,0 +1,26 @@
+{
+    "splitting_strategy": "Fixed-size splitting",
+    "chunk_size": 180,
+    "overlap": 30,
+    "chunks": [
+        "The Eiffel Tower, located in Paris, France, was constructed between 1887 and 1889 as the entrance arch to the 1889 World’s Fair.\nIt was designed by Gustave Eiffel’s engineering com",
+        "stave Eiffel’s engineering company and initially faced criticism from artists and intellectuals who considered it an eyesore.\nToday, the Eiffel Tower is one of the most visited mon",
+        "is one of the most visited monuments in the world, attracting over 7 million visitors annually.\nIn 2015, special lighting systems were added to enhance its nighttime appearance and",
+        "e its nighttime appearance and improve energy efficiency."
+    ],
+    "key_facts": {
+        "monument": "Eiffel Tower",
+        "location": "Paris, France",
+        "construction_period": "1887-1889",
+        "world_fair": "1889",
+        "designer": "Gustave Eiffel's engineering company",
+        "initial_reaction": "Criticized by artists and intellectuals",
+        "annual_visitors": "Over 7 million",
+        "lighting_upgrade": "2015",
+        "lighting_purpose": [
+            "Improve nighttime appearance",
+            "Improve energy efficiency"
+        ]
+    },
+    "summary": "The Eiffel Tower in Paris, France, was constructed between 1887 and 1889 as the entrance arch to the 1889 World's Fair. It was designed by Gustave Eiffel's engineering company and initially faced criticism. Today, it attracts over 7 million visitors annually. In 2015, special lighting systems were added to improve its nighttime appearance and energy efficiency."
+}
